@@ -5,7 +5,9 @@
 
 # Hack Club ASIC Run 1
 
-- Visit https://asic.hackclub.com for more information on the project and how to get involved.
+<img width="1200" height="515" alt="Group 7(1)" src="https://github.com/user-attachments/assets/ee02f6ab-5d5c-4984-8ecc-0a5d85fbf27d" />
+
+Visit https://asic.hackclub.com for more information on the project and how to get involved.
 
 To learn about the chip's architecture, please refer to [the multiplexer documentation](https://github.com/TinyTapeout/tt-multiplexer/blob/main/docs/INFO.md).
 
